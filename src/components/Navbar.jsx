@@ -5,7 +5,7 @@ import Responsive from './Responsive';
 const Navbar = () => {
   const [open,setOpen]=useState(false);
   return (
-    <div className='max-w-7xl mx-auto py-4 flex justify-between items-center px-2 md:px-0 bg-[#0f131f89] z-21'>
+    <div className='max-w-7xl mx-auto py-4 flex justify-between items-center px-2 md:px-4 bg-[#0f131f89] z-21'>
       {/* logoSection */}
       <div className="logo">
         <h2 className='font-light text-2xl cursor-pointer'>HR<span className='text-[#9d9aad] font-bold'>Tech</span></h2>
@@ -26,4 +26,4 @@ const Navbar = () => {
   )
 }
 
-export default Navbar
+export default Navbar;
