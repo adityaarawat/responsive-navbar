@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+body {
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+/* Blurred gradient layer */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(160deg, #020204, #181533f1, #09090e);
+  filter: blur(40px);
+  transform: scale(1.1);
+  z-index: -1;
+}
+
+/* navbar login button styling */
+
+
+.btn{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-transform: uppercase;
+  font-size: 16px;
+  position: relative;
+  width: 100px;
+  height: 35px;
+  transition: all 0.25 ease-in-out;
+}
+
+.btn:hover{
+  background-color: rgb(42, 42, 98);
+  box-shadow: 0px 1px 1px #000000ab;
+}
+.btn:active{
+  transform: scale(0.9);
+}
